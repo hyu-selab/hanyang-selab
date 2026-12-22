@@ -1,5 +1,5 @@
 ---
-name: Salma Elkarmy
+name: Elkarmy Salma
 role: master
 description: 석사과정
 aliases:

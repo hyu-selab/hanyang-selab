@@ -2,7 +2,7 @@
 name: Yujin Lee
 image: images/yujin-lee.jpg
 role: master
-description: (주)LIG넥스원
+description: 석사 졸업
 aliases:
   - 이유진
   - Yujin Lee
