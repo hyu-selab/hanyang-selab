@@ -3,7 +3,11 @@
   {% assign icon = site.data.types[include.type].icon
     | default: "fa-solid fa-circle-info"
   %}
-  {% include icon.html icon=icon %}
+  {% if include.emoji %}
+    <span class="icon" aria-hidden="true">{{ include.emoji }}</span>
+  {% else %}
+    {% include icon.html icon=icon %}
+  {% endif %}
   <div class="alert-content">
     {{ include.content | markdownify }}
   </div>
