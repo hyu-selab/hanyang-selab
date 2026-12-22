@@ -1,7 +1,7 @@
 
 # SELAB@Hanyang Univ. ERICA homepage sources
 
-Visit **[selab.hanyang.ac.kr](http://selab.hanyang.ac.kr)** 🚀
+Visit **[selab.hanyang.ac.kr](https://selab.hanyang.ac.kr)** 🚀
 
 This repo will be managed by the collaborators and me.
 
