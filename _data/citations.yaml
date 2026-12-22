@@ -383,12 +383,14 @@
   - Scott Uk-Jin Lee
   publisher: 2023 IEEE International Conference on Software Analysis, Evolution and
     Reengineering (SANER)
-  date: '2023-03-01'
-  link: https://doi.org/g8x236
+  date: '2023-03-21'
+  link: https://ieeexplore.ieee.org/document/10123486
   orcid: 0000-0001-8019-8720
   gichan: true
-  plugin: orcid.py
-  file: orcid.yaml
+  plugin: sources.py
+  file: sources.yaml
+  type: paper
+  description: null
 - id: doi:10.1109/BCCA50787.2020.9274461
   title: Why the new consensus mechanism is needed in blockchain technology?
   authors:
@@ -404,18 +406,492 @@
   file: sources.yaml
   type: paper
   scott: true
-- id: doi:10.1109/SANER56733.2023.00026
-  title: An Empirical Comparison of Model-Agnostic Techniques for Defect Prediction
-    Models
+- type: paper
+  title: 'SE-GTR: Smell Evidence-Guided Repair of Automatically Generated Unit Tests'
+  authors:
+  - Seungho Kim
+  - Scott Uk-Jin Lee
+  publisher: 2026 IEEE 37th International Symposium on Software Reliability Engineering
+    (ISSRE)
+  date: '2026-10-20'
+  description: Proceedings forthcoming.
+  plugin: sources.py
+  file: sources.yaml
+- type: unpublished
+  title: Evaluating Robustness Across the Defect Prioritization Pipeline
+  authors:
+  - Joonwoo Lee
+  - Scott Uk-Jin Lee
+  publisher: 2027 IEEE International Conference on Software Analysis, Evolution and
+    Reengineering (SANER)
+  date: '2027-03-09'
+  description: Accepted, to appear.
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.9708/jksci.2026.31.09.143
+  title: A Temporal Consistency Architecture for Real-Time Multi-Sensor Track Displays
+    under Out-of-Sequence Measurements
+  authors:
+  - Seungho Kim
+  - Joonwoo Lee
+  - Scott Uk-Jin Lee
+  publisher: "\uD55C\uAD6D\uCEF4\uD4E8\uD130\uC815\uBCF4\uD559\uD68C"
+  date: '2026-09-30'
+  link: https://doi.org/10.9708/jksci.2026.31.09.143
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.9708/jksci.2026.31.09.077
+  title: Expert Evaluation and Implementation Feasibility of AI-Generated Scientific
+    Dashboard Prototypes Using Controlled Layout Prompting
+  authors:
+  - Joonwoo Lee
+  - Seungho Kim
+  - Scott Uk-Jin Lee
+  publisher: "\uD55C\uAD6D\uCEF4\uD4E8\uD130\uC815\uBCF4\uD559\uD68C"
+  date: '2026-09-30'
+  link: https://doi.org/10.9708/jksci.2026.31.09.077
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929401
+  title: A Critical Analysis of Model-Based Reinforcement Learning and Policy Gradient
+    Methods in Dynamic Environments
+  authors:
+  - Elkarmy Salma
+  - Scott Uk-Jin Lee
+  publisher: "2026 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2026-06-24'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929401
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929395
+  title: Optimal Budget Detection for Test-Time Scaling in Code Generation
+  authors:
+  - Xiongtao Zhang
+  - Scott Uk-Jin Lee
+  publisher: "2026 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2026-06-24'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929395
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/apsec66846.2025.00072
+  title: Enhancing Diffusion-Driven Test Input Generation using Large Language Model
+  authors:
+  - Joonwoo Lee
+  - Seungho Kim
+  - Scott Uk-Jin Lee
+  publisher: 2025 32nd Asia-Pacific Software Engineering Conference (APSEC)
+  date: '2025-12-02'
+  link: https://doi.org/10.1109/apsec66846.2025.00072
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/iceic64972.2025.10879718
+  title: A System Design for 3D Visualization of Underwater Multi-Target Tracking
+    Based on Unity 3D and GMPHD Filter
+  authors:
+  - Seungho Kim
+  - Scott Uk-Jin Lee
+  publisher: 2025 International Conference on Electronics, Information, and Communication
+    (ICEIC)
+  date: '2025-01-19'
+  link: https://doi.org/10.1109/iceic64972.2025.10879718
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/iceic64972.2025.10879688
+  title: Exploration of Diffusion-Based Test Case Generation of Autonomous Driving
+    Systems
+  authors:
+  - Joonwoo Lee
+  - Scott Uk-Jin Lee
+  publisher: 2025 International Conference on Electronics, Information, and Communication
+    (ICEIC)
+  date: '2025-01-19'
+  link: https://doi.org/10.1109/iceic64972.2025.10879688
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318197
+  title: Reinforcement Learning-Based Bug Mitigation Strategies in AAA Game Development
+  authors:
+  - Hakjin Lee
+  - Scott Uk-Jin Lee
+  publisher: "2025 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2025-07-02'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318197
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318200
+  title: Proposal of Test Data Augmentation using Diffusion models
+  authors:
+  - Joonwoo Lee
+  - Scott Uk-Jin Lee
+  publisher: "2025 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2025-07-02'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318200
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318199
+  title: 'PVCE: A Lightweight Framework for Verifying LLM Response Consistency via
+    Prompt-Variant'
+  authors:
+  - Jeongbin Park
+  - Scott Uk-Jin Lee
+  publisher: "2025 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2025-07-02'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318199
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318198
+  title: 'Augmenting Assertions in Automatically Generated Tests: Effects of LLM-Based
+    Test Code Enhancement on Mutation Fault Detection'
+  authors:
+  - Seungho Kim
+  - Scott Uk-Jin Lee
+  publisher: "2025 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2025-07-02'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318198
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337900
+  title: Analysis of Barriers to the Digital Transformation Progress of Truck Drivers'
+    Operations and Proposal for Accelerating the Process
+  authors:
+  - Garyeong Kim
+  - Scott Uk-Jin Lee
+  publisher: "2025 \uD55C\uAD6D\uCEF4\uD4E8\uD130\uC815\uBCF4\uD559\uD68C \uD558\uACC4\
+    \uD559\uC220\uB300\uD68C"
+  date: '2025-07-08'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12337900
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041904
+  title: Evaluation of Diffusion-based Data Augmentation
+  authors:
+  - Joonwoo Lee
+  - Scott Uk-Jin Lee
+  publisher: "2024 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uC18C\uD504\
+    \uD2B8\uC6E8\uC5B4\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2024-12-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041904
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12042352
+  title: Design and Implementation of an AI-based Chatbot for Supporting Resume Writing
+    through PDF Analysis
+  authors:
+  - "\uBC15\uC724\uC544"
+  - Scott Uk-Jin Lee
+  publisher: "2024 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uC18C\uD504\
+    \uD2B8\uC6E8\uC5B4\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2024-12-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12042352
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041926
+  title: Measurement and Comparative Analysis of LLM Output Accuracy According to
+    Prompting Technique
+  authors:
+  - Jeongbin Park
+  - Seungho Kim
+  - Scott Uk-Jin Lee
+  publisher: "2024 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uC18C\uD504\
+    \uD2B8\uC6E8\uC5B4\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2024-12-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041926
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041914
+  title: Designing a Mobile Application to Improve Complex Medication Management Systems
+  authors:
+  - Seungho Kim
+  - Jeongbin Park
+  - Scott Uk-Jin Lee
+  publisher: "2024 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uC18C\uD504\
+    \uD2B8\uC6E8\uC5B4\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2024-12-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041914
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11926050
+  title: Game development trends using Artificial Intelligence and virtual space testing
+  authors:
+  - Hakjin Lee
+  - Scott Uk-Jin Lee
+  publisher: "2024 \uD55C\uAD6D\uCEF4\uD4E8\uD130\uC815\uBCF4\uD559\uD68C \uD558\uACC4\
+    \uD559\uC220\uB300\uD68C"
+  date: '2024-07-11'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11926050
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11926260
+  title: Proposal for a Mobile Application Development Process Management Method Based
+    on Empirical Research
+  authors:
+  - Jeongbin Park
+  - Scott Uk-Jin Lee
+  publisher: "2024 \uD55C\uAD6D\uCEF4\uD4E8\uD130\uC815\uBCF4\uD559\uD68C \uD558\uACC4\
+    \uD559\uC220\uB300\uD68C"
+  date: '2024-07-11'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11926260
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11926086
+  title: Development of Sensor Data Optimization Software for Cost Reduction in IoT
+    Services
+  authors:
+  - Seungho Kim
+  - Scott Uk-Jin Lee
+  publisher: "2024 \uD55C\uAD6D\uCEF4\uD4E8\uD130\uC815\uBCF4\uD559\uD68C \uD558\uACC4\
+    \uD559\uC220\uB300\uD68C"
+  date: '2024-07-11'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11926086
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11925992
+  title: Proposal of Deep Learning Systems Testing Framework Using Generative Large
+    Language Models
+  authors:
+  - Joonwoo Lee
+  - Hansae Ju
+  - Scott Uk-Jin Lee
+  publisher: "2024 \uD55C\uAD6D\uCEF4\uD4E8\uD130\uC815\uBCF4\uD559\uD68C \uD558\uACC4\
+    \uD559\uC220\uB300\uD68C"
+  date: '2024-07-11'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11925992
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11662108
+  title: Towards Automated Testing of Metaverse
+  authors:
+  - Scott Uk-Jin Lee
+  - Seokhun Kim
+  publisher: "\uD55C\uAD6D\uCF58\uD150\uCE20\uD559\uD68C ICCC 2023"
+  date: '2023-12-15'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11662108
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11705192
+  title: A deep learning compilation framework that jointly optimizes computation
+    and data
+  authors:
+  - Qing Wang
+  - Scott Uk-Jin Lee
+  publisher: "2023 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uC18C\uD504\
+    \uD2B8\uC6E8\uC5B4\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2023-12-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11705192
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11705049
+  title: Comparing the Effects of Automation Tools in Software Development
+  authors:
+  - Garyeong Kim
+  - Scott Uk-Jin Lee
+  publisher: "2023 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uC18C\uD504\
+    \uD2B8\uC6E8\uC5B4\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2023-12-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11705049
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11705469
+  title: A Survey on Students Perception of the Importance of Internal and Human Factors
+    Influencing Software Development Productivity
+  authors:
+  - Jeongbin Park
+  - Hakjin Lee
+  - Scott Uk-Jin Lee
+  publisher: "2023 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uC18C\uD504\
+    \uD2B8\uC6E8\uC5B4\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2023-12-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11705469
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11487985
+  title: A Survey on Web Function Automation Testing
+  authors:
+  - Qing Wang
+  - Scott Uk-Jin Lee
+  publisher: "2023 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2023-06-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11487985
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488512
+  title: Development of Public Institution Web Page URL Error and Contents Change
+    Detection System
+  authors:
+  - Seungho Kim
+  - Gichan Lee
+  - Scott Uk-Jin Lee
+  publisher: "2023 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2023-06-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488512
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488513
+  title: Proposing Strategies for Minimizing Commercial API Usage Fees of Start-up
+  authors:
+  - Jeongbin Park
+  - Hansae Ju
+  - Scott Uk-Jin Lee
+  publisher: "2023 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2023-06-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11488513
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11487992
+  title: Trends and Analysis of the Latest Developments in Fuzzer Performance Evaluation
+  authors:
+  - Yujin Lee
+  - Joonwoo Lee
+  - Hakjin Lee
+  - Scott Uk-Jin Lee
+  publisher: "2023 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2023-06-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11487992
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11121479
+  title: Traffic Analysis System based on FCN-rLSTM model
+  authors:
+  - Taeyoon Kwon
+  - "\uC724\uCC2C\uC6C5"
+  - "\uC190\uD64D\uC77C"
+  - "\uAE40\uAE30\uD0DC"
+  - Scott Uk-Jin Lee
+  publisher: "2022 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uD55C\uAD6D\uCEF4\uD4E8\
+    \uD130\uC885\uD569\uD559\uC220\uB300\uD68C"
+  date: '2022-06-29'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11121479
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.5626/KTCP.2018.24.2.82
+  title: Effective Methodology for Collecting Contextual Factors and Information that
+    Affects The XACML Policy Evaluation
+  authors:
+  - YounGeun Ahn
+  - Gichan Lee
+  - Scott Uk-Jin Lee
+  publisher: "\uC815\uBCF4\uACFC\uD559\uD68C \uCEF4\uD4E8\uD305\uC758 \uC2E4\uC81C\
+    \ \uB17C\uBB38\uC9C0"
+  date: '2018-02-15'
+  link: https://doi.org/10.5626/KTCP.2018.24.2.82
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322183
+  title: How to collect effective policy evaluation factors upon request when creating
+    XACML policies
+  authors:
+  - Yongtaek Oh
+  - Scott Uk-Jin Lee
+  publisher: "\uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C 2017 \uD55C\uAD6D\uC18C\uD504\
+    \uD2B8\uC6E8\uC5B4\uC885\uD569\uD559\uC220\uB300\uD68C \uB17C\uBB38\uC9D1"
+  date: '2017-12-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322183
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07115862
+  title: Proposition of IoT Platform Considering the Access Control Policy Collision
   authors:
   - Gichan Lee
   - Scott Uk-Jin Lee
-  publisher: 2023 IEEE International Conference on Software Analysis, Evolution and
-    Reengineering (SANER)
-  date: '2023-03-21'
-  link: https://ieeexplore.ieee.org/document/10123486
+  publisher: "\uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C 2016\uB144 \uB3D9\uACC4\uD559\
+    \uC220\uB300\uD68C \uB17C\uBB38\uC9D1"
+  date: '2016-12-21'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07115862
   type: paper
-  description: null
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07116233
+  title: Smart Apartment Service Management System Using NFC with Smart Phone
+  authors:
+  - Yongtaek Oh
+  - "\uCC9C\uC720\uC815"
+  - "\uCD5C\uC21C\uC601"
+  - Scott Uk-Jin Lee
+  publisher: "\uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C 2016\uB144 \uB3D9\uACC4\uD559\
+    \uC220\uB300\uD68C \uB17C\uBB38\uC9D1"
+  date: '2016-12-21'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07116233
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06602433
+  title: An Efficient Attendance Management System Based on Browser/Server Technique
+  authors:
+  - Zhiqiang Wu
+  - Seonwoong Kim
+  - Abdul Rahim Mohamed Ariffin
+  - Scott Uk-Jin Lee
+  publisher: "\uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C 2015\uB144 \uB3D9\uACC4\uD559\
+    \uC220\uBC1C\uD45C\uD68C \uB17C\uBB38\uC9D1"
+  date: '2015-12-01'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06602433
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06229059
+  title: Management System and Mobile Application to Improve Efficiency and Reliability
+    of Vehicle Service Center
+  authors:
+  - "\uBC15\uADFC\uD658"
+  - Scott Uk-Jin Lee
+  publisher: "2014 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uC815\uAE30\uCD1D\uD68C\
+    \ \uBC0F \uB3D9\uACC4\uD559\uC220\uBC1C\uD45C\uD68C"
+  date: '2014-12-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06229059
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06229108
+  title: Editor Feature to Effectively Manage Source Code Modification
+  authors:
+  - Dahae Sung
+  - Scott Uk-Jin Lee
+  publisher: "2014 \uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C \uC815\uAE30\uCD1D\uD68C\
+    \ \uBC0F \uB3D9\uACC4\uD559\uC220\uBC1C\uD45C\uD68C"
+  date: '2014-12-20'
+  link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06229108
+  type: paper
   plugin: sources.py
   file: sources.yaml
 - id: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11224363
@@ -1301,18 +1777,6 @@
   type: paper
   plugin: sources.py
   file: sources.yaml
-- type: paper
-  title: The Application of Bankers Algorithm in Order Scheduling Management for Deadlock
-    Avoidance
-  authors:
-  - Zhiqiang Wu
-  - Scott Uk-Jin Lee
-  publisher: "\uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C 2016\uB144 \uD55C\uAD6D\uCEF4\
-    \uD4E8\uD130\uC885\uD569\uD559\uC220\uB300\uD68C \uB17C\uBB38\uC9D1"
-  link: https://www.researchgate.net/publication/318315690_The_Application_of_Banker's_Algorithm_in_Order_Scheduling_Management_for_Deadlock_Avoidance
-  date: '2016-06-29'
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.17485/ijst/2016/v9i17/92730
   title: An empirical study over correctness properties for multithreaded programs
   authors:
@@ -1473,18 +1937,6 @@
     \ Scientists and Engineers)"
   date: '2016-06-29'
   link: http://www.dbpia.co.kr/Journal/ArticleDetail/NODE07017602
-  type: paper
-  plugin: sources.py
-  file: sources.yaml
-- id: http://www.dbpia.co.kr/Journal/ArticleDetail/NODE07017600
-  title: Improvement of Crowdsourcing based Software Development Process
-  authors:
-  - Hyung-Lak Kim
-  - Scott Uk-Jin Lee
-  publisher: "\uD55C\uAD6D\uC815\uBCF4\uACFC\uD559\uD68C (Korean Institute of Information\
-    \ Scientists and Engineers)"
-  date: '2016-06-29'
-  link: http://www.dbpia.co.kr/Journal/ArticleDetail/NODE07017600
   type: paper
   plugin: sources.py
   file: sources.yaml
