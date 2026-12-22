@@ -1,1 +1,1 @@
-Sitemap: http://selab.hanyang.ac.kr/sitemap.xml
+Sitemap: https://selab.hanyang.ac.kr/sitemap.xml
