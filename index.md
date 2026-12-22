@@ -2,6 +2,12 @@
 ---
 
 {%
+  include alert.html
+  type="success"
+  content="Good news from SELAB! *Evaluating Robustness Across the Defect Prioritization Pipeline*, by **Joonwoo Lee** and **Scott Uk-Jin Lee**, was accepted at **SANER 2027**. Congratulations, Joonwoo! 👏"
+%}
+
+{%
   include button.html
   type="email"
   tooltip="대표 이메일"
