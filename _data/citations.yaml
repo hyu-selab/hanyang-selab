@@ -44,21 +44,6 @@
   file: sources.yaml
   gichan: true
   type: paper
-- id: doi:10.2139/ssrn.5002856
-  title: 'S&amp;amp;SEM: A Secure and Speed-Up Election Mechanism for PoS-Based Blockchain
-    Network'
-  authors:
-  - Sana Naz
-  - Scott  Uk-Jin Lee
-  - Mohsin Javaid Siddiqui
-  publisher: Elsevier BV
-  date: '2025-01-01'
-  link: https://doi.org/hczmq5
-  orcid: 0009-0008-5948-8254
-  scott: true
-  plugin: orcid.py
-  file: orcid.yaml
-  sana: true
 - id: doi:10.1145/3691620.3695056
   title: 'NeuroJIT: Improving Just-In-Time Defect Prediction Using Neurophysiological
     and Empirical Perceptions of Modern Developers'
@@ -381,11 +366,15 @@
   publisher: 2025 IEEE International Conference on Software Analysis, Evolution and
     Reengineering (SANER)
   date: '2025-03-04'
-  link: https://doi.org/g9tj5h
-  orcid: 0000-0001-8019-8720
+  link: https://doi.org/10.1109/SANER64311.2025.00051
+  orcid: 0009-0007-1064-1521
   gichan: true
-  plugin: orcid.py
-  file: orcid.yaml
+  plugin: sources.py
+  file: sources.yaml
+  scott: true
+  hansae: true
+  type: paper
+  description: null
 - id: doi:10.1109/saner56733.2023.00026
   title: An Empirical Comparison of Model-Agnostic Techniques for Defect Prediction
     Models
@@ -415,25 +404,6 @@
   file: sources.yaml
   type: paper
   scott: true
-- id: doi:10.1109/SANER64311.2025.00051
-  title: Can We Trust the Actionable Guidance from Explainable AI Techniques in Defect
-    Prediction?
-  authors:
-  - Gichan Lee
-  - Hansae Ju
-  - Scott Uk-Jin Lee
-  publisher: 2025 IEEE International Conference on Software Analysis, Evolution and
-    Reengineering (SANER)
-  date: '2025-03-04'
-  link: https://doi.org/10.1109/SANER64311.2025.00051
-  orcid: 0009-0007-1064-1521
-  scott: true
-  plugin: sources.py
-  file: sources.yaml
-  gichan: true
-  hansae: true
-  type: paper
-  description: null
 - id: doi:10.1109/SANER56733.2023.00026
   title: An Empirical Comparison of Model-Agnostic Techniques for Defect Prediction
     Models
