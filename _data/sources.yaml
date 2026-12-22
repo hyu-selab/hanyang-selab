@@ -1,4 +1,7 @@
-- id: doi:10.1109/SANER64311.2025.00051
+- id: doi:10.2139/ssrn.5002856
+  remove: true
+
+- id: doi:10.1109/saner64311.2025.00051
   title: 'Can We Trust the Actionable Guidance from Explainable AI Techniques in Defect Prediction?'
   authors:
     - Gichan Lee
