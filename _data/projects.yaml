@@ -5,6 +5,13 @@
   tags:
     - PI
 
+- title: Brain Korea 21 Four - Education/Research/Industry-Centric Physical AI Education and Research Group (Hanyang University ERICA)
+  subtitle: 2025.09 – 2027.08
+  group: featured
+  description: Ministry of Education (approx. ₩800,000,000 / year)
+  tags:
+    - CI
+
 - title: Development of Deep Learning-based Debugging Workbench Explaining Line-level Bug Prediction 
   subtitle: 2023.03 – 2026.02
   description: Ministry of Science and ICT (Mid-career Research Program) (₩284,218,000)
@@ -97,8 +104,8 @@
     - PI
   
 - title: Brain Korea 21 Four - Education and Research Center for Artificial Intelligence in Healthcare (Hanyang University ERICA)
-  subtitle: 2020.09 – 2025.08
-  description: Ministry of Science and ICT (approx.₩690,000,000 / year)
+  subtitle: 2020.09 – 2025.02
+  description: Ministry of Education (approx. ₩690,000,000 / year)
   tags:
     - CI
 
