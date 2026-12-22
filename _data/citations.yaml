@@ -1,5 +1,20 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1109/ACCESS.2026.3672166
+  title: 'Screening Interface Usability With Multi-Modal LLMs: A Case Study on BOTMA
+    Dashboards'
+  authors:
+  - Joonwoo Lee
+  - Seungho Kim
+  - Scott Uk-Jin Lee
+  publisher: IEEE Access
+  date: '2026-01-01'
+  link: https://doi.org/hczmq4
+  orcid: 0009-0000-5690-6483
+  scott: true
+  plugin: orcid.py
+  file: orcid.yaml
+  junwoo: true
 - id: doi:10.3390/app15105400
   title: 'Nazfast: An Exceedingly Scalable, Secure, and Decentralized Consensus for
     Blockchain Network Powered by S&amp;SEM and Sea Shield'
@@ -29,6 +44,21 @@
   file: sources.yaml
   gichan: true
   type: paper
+- id: doi:10.2139/ssrn.5002856
+  title: 'S&amp;amp;SEM: A Secure and Speed-Up Election Mechanism for PoS-Based Blockchain
+    Network'
+  authors:
+  - Sana Naz
+  - Scott  Uk-Jin Lee
+  - Mohsin Javaid Siddiqui
+  publisher: Elsevier BV
+  date: '2025-01-01'
+  link: https://doi.org/hczmq5
+  orcid: 0009-0008-5948-8254
+  scott: true
+  plugin: orcid.py
+  file: orcid.yaml
+  sana: true
 - id: doi:10.1145/3691620.3695056
   title: 'NeuroJIT: Improving Just-In-Time Defect Prediction Using Neurophysiological
     and Empirical Perceptions of Modern Developers'
@@ -341,6 +371,21 @@
   plugin: sources.py
   file: sources.yaml
   type: paper
+- id: doi:10.1109/saner64311.2025.00051
+  title: Can We Trust the Actionable Guidance from Explainable AI Techniques in Defect
+    Prediction?
+  authors:
+  - Gichan Lee
+  - Hansae Ju
+  - Scott Uk-Jin Lee
+  publisher: 2025 IEEE International Conference on Software Analysis, Evolution and
+    Reengineering (SANER)
+  date: '2025-03-04'
+  link: https://doi.org/g9tj5h
+  orcid: 0000-0001-8019-8720
+  gichan: true
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1109/saner56733.2023.00026
   title: An Empirical Comparison of Model-Agnostic Techniques for Defect Prediction
     Models
