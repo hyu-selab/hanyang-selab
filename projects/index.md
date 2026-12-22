@@ -8,7 +8,7 @@ nav:
 # {% include icon.html icon="fa-solid fa-wrench" %}Projects
 
 {% include tags.html tags="pi, ci" link="/projects/" %}
-## Current (2025)
+## Current (2026)
 {% include list.html component="card" data="projects" filter="group == 'featured'" %}
 {% include section.html %}
 
