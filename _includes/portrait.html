@@ -23,11 +23,11 @@
     {% endif %}
 
     <img
-      src="{{ member.image | relative_url | uri_escape }}"
+      src="{{ member.image | default: "images/avatar-default.svg" | relative_url | uri_escape }}"
       class="portrait-image"
       alt="member portrait"
       loading="lazy"
-      {% include fallback.html %}
+      onerror="this.src = '{{ "images/avatar-default.svg" | relative_url }}'; this.onerror = null;"
     >
 
     {% if member.name %}

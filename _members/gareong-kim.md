@@ -2,7 +2,7 @@
 name: Garyeong Kim
 image: images/gareong.jpg
 role: master
-description: 석사과정
+description: 한국전자통신연구원(ETRI)
 aliases:
   - Garyeong Kim
   - 김가령

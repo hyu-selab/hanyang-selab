@@ -1,8 +1,8 @@
 ---
 name: Gichan Lee
 image: images/이기찬.jpg
-role: phd
-description: 석박사통합과정
+role: postdoc
+description: 박사후연구원 (Post-Doc.)
 aliases:
   - Gichan Lee
   - 이기찬

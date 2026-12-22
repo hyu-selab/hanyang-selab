@@ -2,10 +2,10 @@
 name: Hakjin Lee
 image: images/이학진.jpg
 role: phd
-description: 석박사통합과정
+description: 박사 수료
 aliases:
   - Hakjin Lee
-group: 현역
+group: 박사졸
 links:
   email: gsdjini91@gmail.com
   orcid: 0009-0004-8912-2262

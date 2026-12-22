@@ -1,5 +1,5 @@
 ---
-name: Scott Uk-jin Lee
+name: Scott Uk-Jin Lee
 image: images/이욱진.jpg
 role: pi
 description: 지도교수
